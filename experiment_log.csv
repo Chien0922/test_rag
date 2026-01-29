@@ -1,0 +1,14 @@
+Experiment ID,Date,Method,Avg Retrieval Score,Avg Faithfulness,Retrieval Pass Rate,Faithfulness Pass Rate,Avg Response Time,Success Rate,Note
+exp_001,2026-01-27,Naive RAG (Baseline),2.9,3.1,N/A,N/A,7.22s,100%,原始架構，無優化
+exp_002,2026-01-27,test_concurrency,1.8,1.6,20.0%,0.0%,5.76s,100.0%,並發測試驗證
+exp_003,2026-01-27,baseline_current_system,1.75,2.72,15.5%,26.5%,100.0%,5.63s,100.0%,
+exp_004,2026-01-27,improved_system_v1,1.69,2.77,13.5%,29.0%,100.0%,5.57s,100.0%,
+exp_005,2026-01-28,control_vector_only,3.3,3.3,50.0%,50.0%,100.0%,5.13s,100.0%,
+exp_006,2026-01-28,control_vector_only,3.36,3.6,52.0%,59.0%,100.0%,5.38s,100.0%,
+exp_007,2026-01-28,experimental_hybrid,3.41,3.6,53.0%,58.0%,100.0%,5.53s,100.0%,
+exp_008,2026-01-28,experimental_hybrid_topk10,3.48,3.6,55.5%,58.5%,100.0%,6.42s,100.0%,
+exp_009,2026-01-29,embedding_3large_v1,3.33,3.83,51.0%,64.0%,100.0%,4.72s,100.0%,
+exp_010,2026-01-29,exp_010_old_dataset_v2,3.31,3.81,49.5%,64.0%,100.0%,5.45s,100.0%,
+exp_011,2026-01-29,exp_011_new_dataset_v2,1.17,3.69,1.0%,59.0%,100.0%,3.70s,100.0%,
+exp_012,2026-01-29,exp_012_hybrid_rerank,3.6,3.69,56.5%,60.5%,99.5%,9.08s,99.5%,
+exp_013,2026-01-29,exp_013_sufficiency_scoring,3.75,3.91,60.5%,66.0%,100.0%,8.23s,100.0%,

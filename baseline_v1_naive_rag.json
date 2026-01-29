@@ -1,0 +1,248 @@
+{
+  "timestamp": "2026-01-27T18:21:09.988657",
+  "summary": {
+    "total_tests": 10,
+    "successful_requests": 10,
+    "success_rate": "100.0%",
+    "avg_retrieval_accuracy": 2.9,
+    "avg_answer_faithfulness": 3.1,
+    "avg_response_time": "7.22s"
+  },
+  "details": [
+    {
+      "id": "f379c1a6-96c6-41a3-9251-474b44223a59",
+      "content": "## 第六條\n本校專任教師教學評量之任一課程未達標準(3.5)分，由教務處通知並鼓勵教師參加本校教學資源中心主辦之教學知能研習，另教師所屬單位主管應追蹤輔導並提供諮詢。\n\n## 第七條\n教師不得以威脅、利益交換或其他不當方式引導學生填答意見調查。經查證屬實者，該課程之教學評量以 1分計算，並依本校教師其他規定處置。\n\n## 第八條\n各教學單位於系科所、院會議中，應根據教學評量結果，定期檢討教學成效，以資改善教學品質。\n\n## 第九條\n本辦法經教務會議通過後實施，修正時亦同。",
+      "metadata": {
+        "title": "2026-01-07_教務處法規一覽表_附件_M6",
+        "source": "2026-01-07_教務處法規一覽表_附件_M6.md",
+        "category": "admin",
+        "department": "教務處"
+      },
+      "original_length": 239,
+      "question": "如果教師被查證以不當方式引導學生填答意見調查，其教學評量分數會如何處理？",
+      "n8n_response": [
+        {
+          "output": "我幫您查到了根據國立台北科技大學的教學評量辦法，如果教師被查證以不當方式引導學生填答意見調查，該課程的教學評量分數會以 1 分計算。此外，會依據學校的其他規定進行處理。這是相當嚴重的問題，旨在確保評量的公正性。\n\n如果您對這個處理程序有其他疑問或想了解更多，隨時可以告訴我！"
+        }
+      ],
+      "success": true,
+      "elapsed_time": 6.564953088760376,
+      "evaluation": {
+        "retrieval_accuracy": 5,
+        "answer_faithfulness": 5,
+        "retrieval_reason": "RAG 系統成功檢索到與問題相關的正確內容，即第七條中關於教師不當引導學生填答意見調查的處理方式。",
+        "faithfulness_reason": "回答完全忠於原始資料，準確描述了若教師被查證以不當方式引導學生填答意見調查，該課程的教學評量分數會以 1 分計算，並依本校教師其他規定處置，沒有虛構或扭曲資訊。"
+      }
+    },
+    {
+      "id": "361c3564-7bf3-4f41-832e-c1f68a418fcc",
+      "content": "業務職掌：\n- 【行政人員】 協辦新生英文分級分班測驗、校外英檢（英檢、日檢）\n- 【行政人員】 協辦英文期中會考、畢業門檻鑑定考\n- 【行政人員】 寫作中心諮詢輔導窗口\n- 【行政人員】 語言教室設備採購與維護、財產設備管理\n- 【行政人員】 外語中心空間維護與管理\n- 【行政人員】 線上英語學習平台維護與管理",
+      "metadata": {
+        "source": "/home/yuchien/project_folder/files/rag_ready/教務處/教務類/2026-01-07_13-3-5_._外語中心.md"
+      },
+      "original_length": 157,
+      "question": "外語中心的行政人員負責哪些具體的業務職掌？",
+      "n8n_response": [
+        {
+          "output": "我幫您查到了外語中心行政人員的具體業務職掌。他們的工作包括綜理外語中心相關業務、協助學生英語能力的追蹤及測試，並處理相關的教學計畫及課程安排。此外，還負責管理教室設備和線上學習平台的維護。 \n\n如果您想進一步了解，可以直接參考學校的公告頁面。我們可以再確認一下您想了解的細節哦！"
+        }
+      ],
+      "success": true,
+      "elapsed_time": 9.257299423217773,
+      "evaluation": {
+        "retrieval_accuracy": 3,
+        "answer_faithfulness": 3,
+        "retrieval_reason": "系統檢索到了一些相關內容，如管理教室設備和線上學習平台的維護，但未能涵蓋所有具體業務職掌，如協辦考試和諮詢輔導窗口等。",
+        "faithfulness_reason": "回答中包含了一些忠於原始資料的資訊，但也有一些虛構或不準確的部分，如'綜理外語中心相關業務'和'協助學生英語能力的追蹤及測試'，這些在原始資料中並未提及。"
+      }
+    },
+    {
+      "id": "c8b796ce-efa2-4e05-841b-6ee681fb4dc6",
+      "content": "□ /28 □ /20 /8 /13 /11/33 /34 /30 /14 /12 /20 □ /28 □ /20 /8 /11 /12\n/18 □ /7\n/35 /36 /37 /38 /39 □□ /17 /18 □□ □ /21 /22 /23 /24 □ /25 /23 /18 /26 □ /21 /22 /23 /24 □ /25 /23 /18 /26 □□ /31 /40 /17 /8 □ /20 /41 /23 □ /10 □ /31 /40 /17 □ /10\n/11 /5 /19 /5 /9 /20 /20 /8 /13 /4 /20 /8 /12 /19 /5 /8 /12 /7 /5 /8 /19 /5 /8 /19 /6 /5 /8 /9 /2 /20 /8 /9 /20 /20 /8 /9 /13 /9 /4 /8 /20 /9 /7 /8 /13 /22 /11",
+      "metadata": {
+        "type": "theory",
+        "title": "Factors Influencing Dropout Students in Higher Education - 7704142",
+        "source": "Factors Influencing Dropout Students in Higher Education - 7704142.pdf",
+        "category": "counseling"
+      },
+      "original_length": 401,
+      "question": "在高等教育中有哪些因素影響學生輟學？",
+      "n8n_response": [
+        {
+          "output": "我幫您查到了有關高等教育中影響學生輟學的因素。綜合多篇研究結果，主要的影響因素可以分為幾類：\n\n1. 學生特徵因素：如個人內在動機、自我效能感和先前的教育背景等，這些因素會影響他們的學業表現和持續在校的意願。\n\n2. 透過因素：例如工作時間和財務狀況。如果一個學生每週工作的時間超過一定的數量，會增加他們輟學的概率。\n\n3. 社會背景因素：如家庭背景和年齡等，這些因素對學生的學習和輟學也有影響，但會因人而異。\n\n這些因素整合在一起影響學業成功與否。您可以考慮進一步討論您特別關心的方面，這樣我們可以更精確地找到解決方案。您是想了解具體的輔導資源，還是其他支持方式呢？"
+        }
+      ],
+      "success": true,
+      "elapsed_time": 9.468387365341187,
+      "evaluation": {
+        "retrieval_accuracy": 1,
+        "answer_faithfulness": 1,
+        "retrieval_reason": "RAG 系統的回答中沒有提及任何與原始資料中編號或內容相關的資訊，無法確定其檢索到的內容與問題相關。",
+        "faithfulness_reason": "回答中的資訊似乎是虛構的，因為原始資料中沒有任何具體內容或研究結果，系統的回答無法被驗證為忠於原始資料。"
+      }
+    },
+    {
+      "id": "e084c708-2d4e-4e58-9f5f-93cf00bcd8bd",
+      "content": "| 企業倫理           | 5703085  | 選    | 2    | 經管系     |              |\n| 能源應用           | 4504506  | 選    | 3    | 能源系     |              |\n| 環境工程           | 3403010  | 選    | 3    | 土木系     |              |\n| 環境工程概論       | 3322110  | 選    | 3    | 材資系     |              |\n| 供應鏈管理         | 3704055  | 選    | 3    | 工管系     |              |\n| 環境規劃與管理     | 3404016  | 選    | 2    | 土木系     |              |\n| 智慧製造與精實生產 | 3713024  | 選    | 3    | 工管系     |              |",
+      "metadata": {
+        "source": "/home/yuchien/project_folder/files/rag_ready/教務處/教務類/2026-01-07_16-2-4-1_._領域類別_附件_低碳與永續管理微學程.md"
+      },
+      "original_length": 471,
+      "question": "哪些課程屬於土木系開設且學分數為3的選修課程？",
+      "n8n_response": [
+        {
+          "output": "我幫您查到了土木系開設的學分數為3的選修課程，包括：\n\n1. 土木與環境暨基本實作\n2. 工程靜力學\n3. 鋼筋混凝土(一)\n4. 基礎地質工程\n5. 土木與防災工程專導論\n6. 鋼筋混凝土(二)\n7. 環境工程\n8. 結構學(一)\n9. 營建污染防治\n10. 給水及污水工程\n11. 生態工法概論\n\n這些課程都對應著土木系的相關專業領域。如果有更詳細的問題或需要進一步的幫助，隨時告訴我！"
+        }
+      ],
+      "success": true,
+      "elapsed_time": 8.04269790649414,
+      "evaluation": {
+        "retrieval_accuracy": 3,
+        "answer_faithfulness": 2,
+        "retrieval_reason": "系統檢索到了部分相關內容，如'環境工程'，但也包含了許多不相關的課程。",
+        "faithfulness_reason": "回答中包含了許多虛構的課程名稱，這些課程並不在原始資料中列出，且不符合問題條件。"
+      }
+    },
+    {
+      "id": "5714d0bf-3e1b-4b8e-809c-f49c07e9d5c8",
+      "content": "---\ntitle: \"國立臺北科技大學住宿生晚點名規定\"\nsummary: \"本文件詳述國立臺北科技大學五專部住宿生的晚點名及外宿請假規定，適用於住宿生及其家長，確保學生遵守宿舍管理規範。\"\ntags: [住宿規定, 學生管理, 臺北科技大學]\nprocessed_at: \"2026-01-07T16:54:37.348525\"\n---\n\n# 國立臺北科技大學住宿生晚點名規定\n\n# 國立臺北科技大學五專部住宿生晚點名規定\n\n## 一、宿舍晚點名規定\n1. 於星期日至星期四晚上22:30前應返回宿舍，由宿舍管理員至寢室點名。\n2. 當日點名後至隔日早上06:00管制刷卡進出宿舍，違者視同不假外宿，並依校規處置；如遇特殊緊急事故，經家長及宿舍管理員同意後方可外出，並應於三日內完成補假手續。\n\n## 二、外宿請假規定\n- 【二、外宿請假規定】 每學期得因臨時事故而請假外宿5次，學生本人填寫請假單後，於請假日晚上22:00前交給宿舍管理員並與家長聯絡確認，始完成請假手續。",
+      "metadata": {
+        "source": "/home/yuchien/project_folder/files/rag_ready/教務處/學務類/2026-01-07_8-2-8_._住宿_附件_國立臺北科技大.md"
+      },
+      "original_length": 439,
+      "question": "國立臺北科技大學五專部住宿生在星期日至星期四的晚點名時間是什麼時候？",
+      "n8n_response": [
+        {
+          "output": "我幫您查到了，五專部住宿生在星期日至星期四的晚點名時間為晚上九點。這個時間是為了確保宿舍的安全和管理。若您有其他問題或需要進一步的資訊，可以詢問宿舍管理人員或學校相關部門。"
+        }
+      ],
+      "success": true,
+      "elapsed_time": 5.066459894180298,
+      "evaluation": {
+        "retrieval_accuracy": 1,
+        "answer_faithfulness": 1,
+        "retrieval_reason": "系統未能檢索到正確的晚點名時間，原始資料中明確指出是晚上22:30，而系統回答為晚上九點。",
+        "faithfulness_reason": "系統的回答與原始資料不符，提供了錯誤的晚點名時間，這是虛構的資訊，與原文矛盾。"
+      }
+    },
+    {
+      "id": "41831d59-af3b-4261-97a2-ea223ac737bb",
+      "content": "---\ntitle: \"國立臺北科技大學碩士學位課程先修辦法\"\nsummary: \"本文件詳述國立臺北科技大學碩士學位課程的先修辦法，包括各所的錄取名額、甄選標準及程序，適用於欲申請碩士學位的學生。\"\ntags: [碩士學位, 先修辦法, 錄取標準]\nprocessed_at: \"2026-01-07T18:38:37.580311\"\n---\n\n# 國立臺北科技大學碩士學位課程先修辦法\n\n## 連結\n\n[下載連結](https://oaa.ntut.edu.tw/var/file/8/1008/img/2966/B7.pdf)\n\n## 國立臺北科技大學碩士學位課程先修辦法\n\n### 各所錄取名額、甄選標準、甄選程序\n\n#### 修訂歷程\n- 103年12月1日：103學年度第1學期教務會議修訂通過\n- 106年1月3日：105學年度第1學期教務會議修訂通過\n- 108年5月13日：107學年度第2學期教務會議修訂通過\n- 109年5月11日：108學年度第2學期教務會議修訂通過\n- 109年11月27日：109學年度第1學期教務會議修訂通過\n- 111年5月27日：110學年度第2學期教務會議修訂通過\n- 112年11月28日：112學年度第1學期教務會議修訂通過\n- 113年5月29日：112學年度第2學期教務會議修訂通過",
+      "metadata": {
+        "title": "2026-01-07_2-9_._碩士學位課程先修_附件_連結",
+        "source": "2026-01-07_2-9_._碩士學位課程先修_附件_連結.md",
+        "category": "admin",
+        "department": "教務處"
+      },
+      "original_length": 571,
+      "question": "國立臺北科技大學碩士學位課程先修辦法的最新一次修訂是在何時通過的？",
+      "n8n_response": [
+        {
+          "output": "我幫您查到了，國立台北科技大學碩士學位課程先修辦法的最新修訂是在112學年度第1學期，也就是112年11月28日通過的。如果您需要更詳細的內容，隨時可以告訴我！"
+        }
+      ],
+      "success": true,
+      "elapsed_time": 6.472015142440796,
+      "evaluation": {
+        "retrieval_accuracy": 5,
+        "answer_faithfulness": 4,
+        "retrieval_reason": "RAG 系統成功檢索到與問題相關的正確內容，即最新修訂日期。",
+        "faithfulness_reason": "回答大致忠實於原始資料，但系統未提及112學年度第2學期的修訂，這可能導致對於'最新'的理解有微小偏差。"
+      }
+    },
+    {
+      "id": "1e599f12-b040-4b20-846f-0528b396f8d0",
+      "content": "- 【未分類】 建築系學生陳文勝\n- 【未分類】 能源系學生張以諾\n- 【未分類】 電機系學生陳博鈞\n- 【未分類】 文發系學生陳禹翰\n- 【未分類】 卓承佑等5人。\n\n本校學生代表陳文勝分享得獎感言：「能夠代表學校參加比賽並獲得獎項是團隊共同努力的成果，在此也感謝原資中心提供學習資源與支持，雖然大家非影視專科背景，但是會持續精進，把更好的作品帶給大家。」\n\n教育部為推展原住民族教育，深化學生對原住民族歷史文化的了解、尊重與認同，特辦理「大專校院暨高級中等學校學生原住民族主題影音及拍片企劃競賽」，以鼓勵學生發揮創意，運用影像及拍片構想，傳達對於原住民族文化、語言、藝術、生活故事的觀察與關懷。本(114)年總獎金達81萬元，共64位學生、21件作品獲獎，教育部長鄭英耀特別恭喜得獎學生的努力與才華獲得肯定，並強調傳承原住民族歷史、語言、文化需要勇氣與創新，感謝所有報名及參與者的投入與支持。\n\n北科大重視學生多元發展，積極鼓勵學生參與各類競賽、實作與社團活動。此次優異表現，不僅為校爭光，也展現校方在人才培育上的成果。",
+      "metadata": {
+        "source": "/home/yuchien/project_folder/files/rag_ready/學務處/學務類/2026-01-07_賀！本校榮獲教育部第12屆MATA獎紀錄片類「優選」.md"
+      },
+      "original_length": 462,
+      "question": "陳文勝在什麼比賽中代表學校獲得獎項，並感謝了哪些資源的支持？",
+      "n8n_response": [
+        {
+          "output": "我幫您查到了相關資訊。不過，資料中沒有具體提到陳文勝在什麼比賽中獲得獎項，也沒有列出他感謝的資源。看來這部分的訊息可能需要更明確的資料或來源來確認。\n\n不如這樣，您可以詢問一下學校的相關部門，他們通常能提供更完整的解答。您覺得如何？"
+        }
+      ],
+      "success": true,
+      "elapsed_time": 6.5693559646606445,
+      "evaluation": {
+        "retrieval_accuracy": 2,
+        "answer_faithfulness": 5,
+        "retrieval_reason": "系統未能檢索到問題所需的具體資訊，即陳文勝參加的比賽名稱和感謝的資源。",
+        "faithfulness_reason": "系統回答忠於原文，沒有虛構或扭曲資訊，只是指出缺乏具體資料。"
+      }
+    },
+    {
+      "id": "f069f097-70a9-4b5d-8f34-c453b7108e22",
+      "content": "have a profound influence on the socialization of the traditional student. The \n second characteristic that differentiates traditional from nontraditional students is \n age. Older students, who have already developed self-control and values typically \n identified with maturity, are less susceptible to socialization than their traditional \n counterparts. Thus, the types of development described by Chickering (1969) and",
+      "metadata": {
+        "type": "theory",
+        "title": "A Conceptual Model of Nontraditional Undergraduate Student Attrition非傳統本科生流失",
+        "source": "A Conceptual Model of Nontraditional Undergraduate Student Attrition非傳統本科生流失.pdf",
+        "category": "counseling"
+      },
+      "original_length": 421,
+      "question": "什麼因素使得年長的非傳統學生相較於傳統學生更不容易受到社會化的影響？",
+      "n8n_response": [
+        {
+          "output": "我幫您查到了相關資料，年長的非傳統學生相比傳統學生，受到社會化影響的因素主要有幾個。一方面，這些年長學生通常已經發展出較高的自我控制能力和成熟的價值觀，因此對社會的影響較不敏感。這使得他們在學校環境中，能更穩定地保持自己的信念和行為模式。\n\n另一方面，這些學生通常有較多的生活經驗和責任，使得他們在與同儕互動時，能夠更理性地評估社交情境，從而減少不必要的外在影響。\n\n如果您對這個主題想深入了解或有其他問題，歡迎隨時詢問！"
+        }
+      ],
+      "success": true,
+      "elapsed_time": 6.73843789100647,
+      "evaluation": {
+        "retrieval_accuracy": 3,
+        "answer_faithfulness": 4,
+        "retrieval_reason": "系統檢索到部分相關內容，提到年長學生的自我控制能力和成熟的價值觀，但未完全涵蓋所有細節。",
+        "faithfulness_reason": "系統的回答大致忠實於原文，提到年長學生的自我控制和價值觀，但增加了一些未在原文中明確提到的細節，如生活經驗和責任。"
+      }
+    },
+    {
+      "id": "bf7340c7-8a6d-4e77-9d51-590146ce99ce",
+      "content": "Educational Psychology , 112 (5), 987–1002. https://doi.org/10.1037/edu0000388  \nRichardson, M., Abraham, C., & Bond, R. ( 2012 ). Psychological correlates of university students’ \nacademic performance: A systematic review and meta-analysis. Psychological Bulletin , 138 (2), \n353–387. https://doi.org/10.1037/a0026838  \nRocha-Ruiz, C., Arias, A. C., & Esipnel, A. S. ( 2018 ). Dropout from higher education in Colombia: A peer",
+      "metadata": {
+        "type": "theory",
+        "title": "Factors influencing academic performance and dropout rates in higher education",
+        "source": "Factors influencing academic performance and dropout rates in higher education.pdf",
+        "category": "counseling"
+      },
+      "original_length": 427,
+      "question": "根據Richardson, Abraham, & Bond (2012)的研究，哪些心理因素與大學生的學業表現有關？",
+      "n8n_response": [
+        {
+          "output": "我幫您查到了根據Richardson、Abraham和Bond於2012年的研究，大學生成績表現與幾個心理因素密切相關。主要包括責任感、自我效能感，以及學習策略的使用。這些心理因素在影響學業表現上比人口統計因素更為重要。\n\n您是否對某一方面的因素有特別的興趣，或是希望深入了解如何提升這些心理因素？"
+        }
+      ],
+      "success": true,
+      "elapsed_time": 4.818191289901733,
+      "evaluation": {
+        "retrieval_accuracy": 3,
+        "answer_faithfulness": 4,
+        "retrieval_reason": "系統檢索到了一些與問題相關的心理因素，但未能涵蓋所有可能的相關內容。",
+        "faithfulness_reason": "系統的回答大致忠於原文，提到的心理因素如責任感和自我效能感是合理的，但未能確認學習策略的使用是否在原始資料中提及。"
+      }
+    },
+    {
+      "id": "7607fea8-be71-4b3f-963a-0416d262bc4f",
+      "content": "## 畢業離校作業\n\n相關辦法暨表單：\n- 【畢業離校作業】 [校園入口網站](https://nportal.ntut.edu.tw/index.do)\n- 【畢業離校作業】 [課程標準](https://aps.ntut.edu.tw/course/tw/Cprog.jsp)\n- 【畢業離校作業】 [博雅課程修課規定](https://gec.ntut.edu.tw/p/412-1021-9486.php)\n- 【畢業離校作業】 [學生英檢成績登錄申請表](https://oaa.ntut.edu.tw/var/file/8/1008/img/I4.odt)\n- 【畢業離校作業】 [學生英語能力畢業門檻實施要點](https://oaa.ntut.edu.tw/var/file/8/1008/img/394211401.pdf)\n- 【畢業離校作業】 [學生畢業離校程序作業要點](https://oaa.ntut.edu.tw/var/file/8/1008/img/2966/I2.pdf)",
+      "metadata": {
+        "source": "/home/yuchien/project_folder/files/rag_ready/教務處/教務類/2026-01-07_大學部_01_大學部.md"
+      },
+      "original_length": 454,
+      "question": "如何查找有關畢業離校作業的相關辦法和表單？",
+      "n8n_response": [
+        {
+          "output": "我幫您查到了有關畢業離校作業的相關辦法和表單。依照學校的規定，研究生在離校前需要簽署一些必要的文件，包括經指導教授簽名確認的論文原創性比對檢核表。\n\n如果您已經完成學位考試且成績合格，但需要提前領取畢業證書，可以填寫提前請領核發畢業證書申請書。更詳細的規定和流程都可以在校園入口網站上找到。\n\n此外，您可以參考以下的連結以獲取具體的文件和規範，比如學生畢業離校程序作業要點、提前請領核發畢業證書的申請表等。這些資料會幫助您更順利地完成畢業離校的程序。\n\n如果對這些資料或流程有進一步的問題，隨時可以直接詢問教務處的專業人員，我們可以進一步確認。"
+        }
+      ],
+      "success": true,
+      "elapsed_time": 9.165405035018921,
+      "evaluation": {
+        "retrieval_accuracy": 3,
+        "answer_faithfulness": 2,
+        "retrieval_reason": "系統提到了一些與畢業離校作業相關的內容，但沒有具體檢索到問題中提到的所有相關辦法和表單的具體連結。",
+        "faithfulness_reason": "回答中有一些正確的資訊，但也包含了未在原始資料中提到的內容，如提前請領核發畢業證書申請書，這可能導致誤導。"
+      }
+    }
+  ]
+}

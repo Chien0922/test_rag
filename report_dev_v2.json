@@ -1,0 +1,227 @@
+{
+  "_meta": {
+    "title": "開發測試 v2",
+    "description": "測試框架開發中期的驗證測試",
+    "experiment_id": "dev_002",
+    "date": "2026-01-27",
+    "dataset": "隨機抽樣",
+    "key_findings": [
+      "框架功能驗證"
+    ],
+    "changes_from_previous": "修復 payload 格式問題"
+  },
+  "timestamp": "2026-01-27T18:10:03.335076",
+  "summary": {
+    "total_tests": 10,
+    "successful_requests": 0,
+    "success_rate": "0.0%",
+    "avg_retrieval_accuracy": 0.0,
+    "avg_answer_faithfulness": 0.0,
+    "avg_response_time": "0.33s"
+  },
+  "details": [
+    {
+      "id": "d277ee50-c8fd-42cb-a655-bf83674be42b",
+      "content": "---\ntitle: \"國立臺北科技大學微學程施行細則\"\nsummary: \"本文件為國立臺北科技大學多媒體人機互動應用與設計微學程的施行細則，詳細說明課程結構、修讀要求及相關規定，旨在培養跨領域技術研發與創作人才。\"\ntags: [微學程, 教育, 課程規定]\nprocessed_at: \"2026-01-07T17:42:25.594489\"\n---\n\n# 國立臺北科技大學微學程施行細則\n\n# 國立臺北科技大學多媒體人機互動應用與設計微學程施行細則\n\n112年5月19日教務會議通過  \n113年11月22日校課程委員會通過  \n\n## 一、依據\n本施行細則依據「國立臺北科技大學學程實施辦法」訂定之。\n\n## 二、微學程目的\n本微學程為培養台灣設計與科技的跨領域技術研發與創作的實務型專業人才。業界對「互動介面設計(UI)及使用者經驗設計(UX)」、「互動程式設計」、「電腦動畫與遊戲」、「虛擬實境(VR)與擴增實境(AR)」及「資料、語音與視覺化」等人才的需求孔急，本微學程著眼有興趣之學子來參與跨領域資通課程，冀望培育其成為前瞻、整合與互動場域之跨領域的軟體菁英人才。\n\n## 三、修讀資格\n本校及臺北聯合大學系統各學制學生，皆得修讀本微學程。\n\n## 四、名額限制\n本微學程認證無名額限制，惟學生選課仍受各開課單位課程選修人數之限制。\n\n## 五、成績計算\n修讀本微學程其科目成績須併入各該學期修習總學分及學期成績，另學生每學期所修學分上下限仍依相關選課規定辦理。\n\n## 六、課程規劃\n本微學程課程規劃表另訂之，課程規劃包括基礎課程、核心課程及總整課程三類，由本校開課。\n\n## 七、證明取得\n欲取得本微學程證明之學生，應至少修畢 12 學分，基礎課程、核心課程、總整課程三類，各類均應修習至少一門實體課程，且核心課程加總整課程合計修習至少三門。核心與總整課程中，至少有二門非為學生所屬系(班)開設之專業課程。\n\n## 八、學分計算\n修畢本微學程科目之學分，屬原系專業課程，計入專業學分；非屬原系專業課程，得計入課程標準之「跨系所選修學分」或「跨領域及自由選修學分」，惟課程名稱或內容相同之科目，不得重複修習。",
+      "metadata": {
+        "title": "2026-01-07_16-2-1-3_._微學程_附件_AVZ",
+        "source": "2026-01-07_16-2-1-3_._微學程_附件_AVZ.md",
+        "category": "admin",
+        "department": "教務處"
+      },
+      "original_length": 914,
+      "question": "國立臺北科技大學多媒體人機互動應用與設計微學程的修讀資格有哪些？",
+      "n8n_response": {
+        "error": "空回應"
+      },
+      "success": false,
+      "elapsed_time": 0.2135324478149414,
+      "evaluation": {
+        "retrieval_accuracy": 0,
+        "answer_faithfulness": 0,
+        "retrieval_reason": "n8n 請求失敗",
+        "faithfulness_reason": "無法評估"
+      }
+    },
+    {
+      "id": "07c2f0e3-7e88-4525-9923-74f9c9080901",
+      "content": "## 下載連結\n- 【下載連結】 [114.12.17-19餐飲衛生檢查表.pdf](https://osa.ntut.edu.tw/app/index.php?Action=downloadfile&file=WVhSMFlXTm9Melk1TDNCMFlWODROVE16TlY4MU5URTRPVEUwWHpjNE1qazBMbkJrWmc9PQ==&fname=WW54RPOKIC44VXMPGGVWJGMOZSB4OOMKQOUW0420A1QL34TSZWUSFCDG0054FGSSPOPOVX10DG04FCJGKOFGTS34B0MOLKMO00RLDCA0WSB0VSOKUSKKXSFCMK00CDZXDGA0SSZWMKKODCIC1434OKLKJDGDPKRKROECUSQOWSTSRKB0DGTSPLJHEDXWPK10)",
+      "metadata": {
+        "source": "/home/yuchien/project_folder/files/rag_ready/學務處/一般公告/2026-01-07_【餐飲衛生管理】114.12.15-19餐飲衛生檢查表.md"
+      },
+      "original_length": 378,
+      "question": "如何下載114.12.17-19的餐飲衛生檢查表？",
+      "n8n_response": {
+        "error": "空回應"
+      },
+      "success": false,
+      "elapsed_time": 0.21646976470947266,
+      "evaluation": {
+        "retrieval_accuracy": 0,
+        "answer_faithfulness": 0,
+        "retrieval_reason": "n8n 請求失敗",
+        "faithfulness_reason": "無法評估"
+      }
+    },
+    {
+      "id": "401265a0-6e87-414d-958b-ec3d5ebce388",
+      "content": "## 聯絡資訊\n**微學程設置主責單位：** 分子科學與工程系  \n**聯絡教師：** 陳錦文老師  \n**E-mail：** cwchen@mail.ntut.edu.tw  \n**電話：** 02-2771-2171 分機：2456  \n\n## 通過紀錄\n- 【通過紀錄】 本學程業經113年5月29日教務會議通過。\n- 【通過紀錄】 本學程業經114年5月6日校課程委員會討論通過。",
+      "metadata": {
+        "source": "/home/yuchien/project_folder/files/rag_ready/教務處/教務類/2026-01-07_16-2-4-1_._領域類別_附件_軟質材料與智慧紡織科技微學程.md"
+      },
+      "original_length": 194,
+      "question": "陳錦文老師的聯絡電話是多少？",
+      "n8n_response": {
+        "error": "空回應"
+      },
+      "success": false,
+      "elapsed_time": 0.2290642261505127,
+      "evaluation": {
+        "retrieval_accuracy": 0,
+        "answer_faithfulness": 0,
+        "retrieval_reason": "n8n 請求失敗",
+        "faithfulness_reason": "無法評估"
+      }
+    },
+    {
+      "id": "b481fe7b-fd2e-4683-b74c-cd0bdb5a7fd5",
+      "content": "| 生態工法概論 | 3404105 | 選 | 3.0/3 | 土木系 | 上 | √ |\n| 工程管理 | 3403007 | 選 | 3.0/3 | 土木系 | 上 | √ |\n| 無人機攝影測量概論與實作 | 3403096 | 選 | 3.0/3 | 土木系 | 上 | √ |",
+      "metadata": {
+        "source": "/home/yuchien/project_folder/files/rag_ready/教務處/教務類/2026-01-07_16-2-1-3_._微學程_附件_AVM_.md"
+      },
+      "original_length": 144,
+      "question": "在土木系提供的選修課程中，哪些課程在上學期開設且有3學分？",
+      "n8n_response": {
+        "error": "空回應"
+      },
+      "success": false,
+      "elapsed_time": 0.3386251926422119,
+      "evaluation": {
+        "retrieval_accuracy": 0,
+        "answer_faithfulness": 0,
+        "retrieval_reason": "n8n 請求失敗",
+        "faithfulness_reason": "無法評估"
+      }
+    },
+    {
+      "id": "a1a67007-4ef7-402b-9614-bec524947e59",
+      "content": "## 修訂歷程\n- 【修訂歷程】 1999年6月25日：學術事務會議修訂及再通過\n- 【修訂歷程】 2001年1月15日：學術事務會議修訂及再通過\n- 【修訂歷程】 2006年4月18日：學術事務會議修訂及再通過\n- 【修訂歷程】 2006年12月26日：學術事務會議修訂及再通過\n- 【修訂歷程】 2008年12月30日：學術事務會議修訂及再通過\n- 【修訂歷程】 2012年5月1日：學術事務會議修訂及再通過\n- 【修訂歷程】 2012年5月30日：學術事務會議修訂及再通過\n- 【修訂歷程】 2015年5月13日：學術事務會議修訂及再通過\n- 【修訂歷程】 2020年5月11日：學術事務會議修訂及再通過\n- 【修訂歷程】 2021年5月12日：學術事務會議決議\n- 【修訂歷程】 2021年12月9日：學術事務會議決議\n- 【修訂歷程】 2022年12月8日：學術事務會議決議",
+      "metadata": {
+        "source": "/home/yuchien/project_folder/files/rag_ready/教務處/法規辦法/2026-01-07_法規一覽表_附件_D2_EN.md"
+      },
+      "original_length": 392,
+      "question": "在修訂歷程中，哪一年有兩次學術事務會議修訂及再通過的記錄？",
+      "n8n_response": {
+        "error": "空回應"
+      },
+      "success": false,
+      "elapsed_time": 0.24429893493652344,
+      "evaluation": {
+        "retrieval_accuracy": 0,
+        "answer_faithfulness": 0,
+        "retrieval_reason": "n8n 請求失敗",
+        "faithfulness_reason": "無法評估"
+      }
+    },
+    {
+      "id": "1afe3ff6-1fdc-4bf3-912e-c2d922571a2c",
+      "content": "## 課程規劃表\n| 課程名稱 | 課程編碼 | 必/選 | 學分 | 開課單位 | 開課年級/時序 | 備註 |\n|----------|----------|-------|------|----------|----------------|------|\n| 奈米材料導論 | 3313142 | 選 | 3/3 | 材資系/大學部 | 上 |  |\n| 材料合成 | 3323016 | 選 | 3/3 | 材資系/大學部 | 下 |  |\n| 奈米材料與科技 | 3203105 | 選 | 3/3 | 化工系/大學部 | 上 |  |\n| 奈米科技概論 | 3004075 | 選 | 3/3 | 機械系/大學部 | 下 |  |\n| 薄膜基礎科學 |  | 選 |  |  |  |  |\n| 奈米分子材料 | 3504014 | 選 | 2/2 | 分子系/大學部 | 上 |  |\n| 薄膜科學與工程 | 3004076 | 選 | 3/3 | 機械系/大學部 | 下 |  |",
+      "metadata": {
+        "source": "/home/yuchien/project_folder/files/rag_ready/教務處/教務類/2026-01-07_16-2-1-3_._微學程_附件_AVT_.md"
+      },
+      "original_length": 449,
+      "question": "有哪些課程是由機械系開設的？",
+      "n8n_response": {
+        "error": "空回應"
+      },
+      "success": false,
+      "elapsed_time": 0.20117783546447754,
+      "evaluation": {
+        "retrieval_accuracy": 0,
+        "answer_faithfulness": 0,
+        "retrieval_reason": "n8n 請求失敗",
+        "faithfulness_reason": "無法評估"
+      }
+    },
+    {
+      "id": "bdfc60d6-88bf-45fd-9e58-6cf2514d16e4",
+      "content": "## 四、建議程度\n本微學程建議英文程度達 CEFR B1 以上等級之學生修讀。\n\n## 五、成績計算\n修讀本微學程其科目成績須併入各該學期修習總學分及學期成績，另學生每學期所修學分上下限仍依相關選課規定辦理。\n\n## 六、審核單位\n本微學程審核單位由經管系主責；本微學程課程規劃表另訂之，課程規劃包括基礎課程及核心課程二類，並分流為英文領域與經管領域。\n\n## 七、證明取得\n欲取得本微學程證明之學生，應至少修畢十學分；課程分為經管領域及應英領域，須擇一修讀；基礎課程須修習一門、核心課程應修習至少三門。\n\n## 八、學分計算\n修畢本微學程科目之學分，屬原系專業課程，計入專業學分；非屬原系專業課程，得計入課程標準之「跨系所選修學分」或「跨領域及自由選修學分」，惟課程名稱或內容相同之科目，不得重複修習。\n\n## 九、學程認定\n學生修畢本微學程所需科目與學分，應向教務單位申請學程修畢認定，經審核通過，由本校核發微學程證書，並於畢業時和學位證書一同領取；如有特殊原因需提前申領者，應檢附相關證明，送請教務單位審查辦理。",
+      "metadata": {
+        "source": "/home/yuchien/project_folder/files/rag_ready/教務處/教務類/2026-01-07_16-2-1-3_._微學程_附件_AVH.md"
+      },
+      "original_length": 460,
+      "question": "如果學生希望取得本微學程的證明，除了至少修讀十學分外，還需要修習哪些類型的課程？",
+      "n8n_response": {
+        "error": "空回應"
+      },
+      "success": false,
+      "elapsed_time": 0.2744591236114502,
+      "evaluation": {
+        "retrieval_accuracy": 0,
+        "answer_faithfulness": 0,
+        "retrieval_reason": "n8n 請求失敗",
+        "faithfulness_reason": "無法評估"
+      }
+    },
+    {
+      "id": "df15cc3b-063d-4847-9ce9-49383a430e94",
+      "content": "| 王嘉欣 | 專任助理 | 分機1238, E-mail：jess@ntut.edu.tw | 教育部計畫經費控管等 | 第一順位：陳駿逸, 第二順位：林欣怡 |\n| 蔡惠菁 | 專案心理師 | 分機1275, E-mail：hjtsai@ntut.edu.tw | 學院個案管理師等 | 第一順位：吳芯瑀, 第二順位：楊佑婷 |\n| 蔡欣茹 | 專案心理師 | 分機1279, E-mail：stacy420@ntut.edu.tw | 學院個案管理師等 | 第一順位：商辰莘, 第二順位：李孟儒 |\n| 林冠瑋 | 專案心理師 | 分機1276, E-mail：kuanwei.lin@ntut.edu.tw | 學院個案管理師等 | 第一順位：游逸惠, 第二順位：蔡欣茹 |\n| 游逸惠 | 專案心理師 | 分機1278, E-mail：ihui@ntut.edu.tw | 學院個案管理師等 | 第一順位：蔡欣茹, 第二順位：商辰莘 |",
+      "metadata": {
+        "source": "/home/yuchien/project_folder/files/rag_ready/學務處/學務類/2026-01-07_5.學生輔導中心.md"
+      },
+      "original_length": 423,
+      "question": "誰是教育部計畫經費控管的專任助理？",
+      "n8n_response": {
+        "error": "空回應"
+      },
+      "success": false,
+      "elapsed_time": 1.094710111618042,
+      "evaluation": {
+        "retrieval_accuracy": 0,
+        "answer_faithfulness": 0,
+        "retrieval_reason": "n8n 請求失敗",
+        "faithfulness_reason": "無法評估"
+      }
+    },
+    {
+      "id": "dfa8d30d-477b-4333-a320-0ed715234c05",
+      "content": "## 致謝\n作者可對任何在研究中提供協助的人或機構表示感謝。標題應為DFKai-SB Bold 20pt，上下各留一行空白（1.5倍行距，12pt），隨後為致謝內容。致謝頁應編號（使用小寫羅馬數字）。\n\n## 目錄\n1. 中文摘要 i  \n2. 英文摘要 ii  \n3. 致謝 iii  \n4. 目錄 iv  \n5. 表格目錄 v  \n6. 圖片目錄 vi  \n7. 第一章 章節標題 1  \n   1.1 第一級副標題 3  \n   1.2 第二級副標題 7  \n8. 第二章 章節標題 11  \n   2.1 第一級副標題 17  \n   2.2 第一級副標題 21  \n      2.2.1 第二級副標題 27  \n      2.2.2 第二級副標題 35  \n   2.3 第一級副標題 42  \n9. 參考文獻 55  \n10. 附錄  \n    A. 第一附錄名稱 57  \n    B. 第二附錄名稱 58  \n    C. 第三附錄名稱 59  \n11. 符號列表 60",
+      "metadata": {
+        "source": "/home/yuchien/project_folder/files/rag_ready/教務處/法規辦法/2026-01-07_教務處法規一覽表_附件_J2en.md"
+      },
+      "original_length": 445,
+      "question": "致謝頁的編號應使用哪種格式？",
+      "n8n_response": {
+        "error": "空回應"
+      },
+      "success": false,
+      "elapsed_time": 0.23167681694030762,
+      "evaluation": {
+        "retrieval_accuracy": 0,
+        "answer_faithfulness": 0,
+        "retrieval_reason": "n8n 請求失敗",
+        "faithfulness_reason": "無法評估"
+      }
+    },
+    {
+      "id": "d36fae27-78ee-4792-ae06-461621e7a50d",
+      "content": "---\ntitle: \"國立臺北科技大學服務學習課程作業要點\"\nsummary: \"本文件詳述國立臺北科技大學服務學習課程的作業要點，包括課程設置、教師聘任、學生要求及獎勵機制等，旨在培養學生的服務精神與責任感。\"\ntags: [服務學習, 課程要點, 教育政策]\nprocessed_at: \"2026-01-08T13:39:01.438561\"\n---\n\n# 國立臺北科技大學服務學習課程作業要點\n\n# 國立臺北科技大學服務學習課程作業要點\n\n## 會議通過日期\n- 【會議通過日期】 97.03.25 九十六學年度第二學期第一次通識課程委員會議通過\n- 【會議通過日期】 97.5.13 九十六學年度第二學期教務會議通過",
+      "metadata": {
+        "source": "/home/yuchien/project_folder/files/rag_ready/教務處/法規辦法/2026-01-07_教務處法規一覽表_附件_E15.md"
+      },
+      "original_length": 314,
+      "question": "國立臺北科技大學服務學習課程作業要點是在哪些會議中通過的？",
+      "n8n_response": {
+        "error": "空回應"
+      },
+      "success": false,
+      "elapsed_time": 0.22882843017578125,
+      "evaluation": {
+        "retrieval_accuracy": 0,
+        "answer_faithfulness": 0,
+        "retrieval_reason": "n8n 請求失敗",
+        "faithfulness_reason": "無法評估"
+      }
+    }
+  ]
+}

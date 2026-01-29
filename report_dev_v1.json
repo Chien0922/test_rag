@@ -1,0 +1,225 @@
+{
+  "_meta": {
+    "title": "開發測試 v1",
+    "description": "測試框架開發初期的驗證測試",
+    "experiment_id": "dev_001",
+    "date": "2026-01-27",
+    "dataset": "隨機抽樣",
+    "key_findings": [
+      "框架功能驗證"
+    ],
+    "changes_from_previous": "初始開發版本"
+  },
+  "timestamp": "2026-01-27T18:04:11.381674",
+  "summary": {
+    "total_tests": 10,
+    "successful_requests": 0,
+    "success_rate": "0.0%",
+    "avg_retrieval_accuracy": 0.0,
+    "avg_answer_faithfulness": 0.0,
+    "avg_response_time": "0.00s"
+  },
+  "details": [
+    {
+      "id": "bbcc8dc6-df9f-49e2-af9b-326dd3a4acac",
+      "content": "---\ntitle: \"資訊安全政策\"\nsummary: \"本文件為國立臺北科技大學計算機與網路中心所制定的資訊安全政策，旨在確保資訊資產的安全，並提供相關責任、目標及管理措施的詳細說明。\"\ntags: [資訊安全, 政策, 國立臺北科技大學]\nprocessed_at: \"2026-01-08T00:08:28.983816\"\n---\n\n# 資訊安全政策\n\n# 資訊安全政策\n\n[下載連結](https://cnc.ntut.edu.tw/var/file/4/1004/img/1233/ISMS-Policy.pdf)\n\n## 目錄\n1. 第一章、目的\n2. 第二章、責任\n3. 第三章、聲明\n4. 第四章、目標\n5. 第五章、內外部議題與溝通\n6. 第六章、資訊安全管理系統有效性評估\n7. 第七章、教育訓練\n8. 第八章、文件紀錄管理\n9. 第九章、內部稽核\n10. 第十章、管理階層審查\n11. 第十一章、資訊資產暨風險管理\n12. 第十二章、政策措施\n13. 第十三章、紀錄",
+      "metadata": {
+        "source": "/home/yuchien/project_folder/files/rag_ready/研發處/一般公告/2026-01-07_行政服務_附件_資訊安全政策.md"
+      },
+      "original_length": 445,
+      "question": "國立臺北科技大學計算機與網路中心的資訊安全政策文件中，第五章討論了哪些內外部議題與溝通措施？",
+      "n8n_response": null,
+      "success": false,
+      "elapsed_time": null,
+      "evaluation": {
+        "retrieval_accuracy": 0,
+        "answer_faithfulness": 0,
+        "retrieval_reason": "n8n 請求失敗",
+        "faithfulness_reason": "無法評估"
+      }
+    },
+    {
+      "id": "c5766b4b-3c2e-47e1-9ee1-2bf8dba1a5eb",
+      "content": "tary withdrawal) in order to invest their time and energies in \n alternative forms of activity even though their experience in \n college may have been, to that point, entirely satisfactory. Con- \n versely, the model also accepts the fact that persons may stay in \n college because of restrictions on their pursuit of alternative \n activities. Easing of restrictions may then lead to noticeable \n changes in rates of dropout even though there are no noticeable",
+      "metadata": {
+        "type": "theory",
+        "title": "Tinto-DropoutHigherEducation-1975",
+        "source": "Tinto-DropoutHigherEducation-1975.pdf",
+        "category": "counseling"
+      },
+      "original_length": 459,
+      "question": "在Tinto的理論中，哪些因素可能會導致大學生選擇退學，儘管他們在校的經驗是令人滿意的？",
+      "n8n_response": null,
+      "success": false,
+      "elapsed_time": null,
+      "evaluation": {
+        "retrieval_accuracy": 0,
+        "answer_faithfulness": 0,
+        "retrieval_reason": "n8n 請求失敗",
+        "faithfulness_reason": "無法評估"
+      }
+    },
+    {
+      "id": "efac953a-4b7c-4664-b9da-c83fb81ef3ca",
+      "content": "## 八、審查\n1. 審查方式：以初審及複審兩階段審查。\n2. 審查重點：包括計畫主持人研究表現與執行計畫能力、雙方合作工作內容分配與貢獻等。\n\n## 九、經費核撥\n本校經費分兩次核撥，百分之五十於計畫開始執行時核撥，另百分之五十於計畫開始執行六個月後核撥。\n\n## 十、計畫主持人或合作計畫主持人之義務\n1. 應於研究期滿後兩個月內繳交研究成果報告。\n2. 需於計畫結束期滿後二年半內繳交符合規範之論文發表篇數。\n\n## 十一、研究計畫完成後成果發表之作者排名規範\n1. 合作雙方計畫主持人均須分別擔任第一作者或通訊作者。\n2. 第一作者亦可以相同貢獻之方式發表。\n3. 若計畫成果有多篇論文發表，共同主持人之列名及排序參酌其參與程度決定。\n\n## 十二、計畫有關之執行期間、經費分配等事宜\n計畫主持人應依相關規定辦理。\n\n## 十三、計畫之研發成果及其智慧財產權\n歸兩校共同擁有，申請專利、技術移轉等應依兩校經費分攤比例分配。\n\n## 十四、計畫主持人對於計畫內容及研究成果之保證\n應保證絕無侵害他人權利，並得依法主張權利或追究法律責任。",
+      "metadata": {
+        "source": "/home/yuchien/project_folder/files/rag_ready/研發處/法規辦法/2017-10-31_技術發展組_附件_295671748.md"
+      },
+      "original_length": 471,
+      "question": "計畫主持人應在什麼時候繳交研究成果報告？",
+      "n8n_response": null,
+      "success": false,
+      "elapsed_time": null,
+      "evaluation": {
+        "retrieval_accuracy": 0,
+        "answer_faithfulness": 0,
+        "retrieval_reason": "n8n 請求失敗",
+        "faithfulness_reason": "無法評估"
+      }
+    },
+    {
+      "id": "19ad1022-1e89-4d0b-8543-5e5064a53dba",
+      "content": "## 肆、實驗室短中長期經營規劃\n\n(如有不足請自行增加表格或欄位填寫)\n\n## 伍、其他補充資料\n\n(如有不足請自行增加表格或欄位填寫)\n\n## 所屬單位(系所)\n\n## 工廠型實驗室名稱\n\n## 參與教師基本資料\n\n| 姓名 | 職稱 |\n|------|------|\n|      |      |\n\n| 學院 | 系所 |\n|------|------|\n|      |      |\n\n| 手機 | 分機 |\n|------|------|\n|      |      |\n\n| E-mail |\n|------|\n|      |\n\n## 聯絡窗口資料\n\n| 姓名 | 職稱 |\n|------|------|\n|      |      |\n\n| 手機 | 分機 |\n|------|------|\n|      |      |\n\n| E-mail |\n|------|\n|      |\n\n## SDGs對應項目\n\n(請勾選符合的項目)\n\n- □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □\n\n## 實驗室經營目標\n\n(請以文字描述、圖片為輔，並強調與SDGs的鏈結)\n\n## 實驗室運作管理機制\n\n(請以文字描述、圖片為輔)\n\n## 職稱      學歷\n\n| 博士 | 碩士 | 學士 | 專科 | 其他 | 合計 | 隔年度 |\n|------|------|------|------|------|------|------|\n|      |      |      |      |      |      |      |\n\n## 預計總人力\n\n| 研究員級 | 人 | 人/年 |\n|------|------|------|\n| 副研究員級 | 人 | 人/年 |\n| 助理研究員級 | 人 | 人/年 |\n| 研究助理級 | 人 | 人/年 |\n| 合 計 | 人 | 人 | 人 | 人 | 人 | 人/年 |\n\n## 非本校計畫名稱\n\n| 委託機構 | 會計編號 | 計畫經費(千元) |\n|------|------|------|\n| (A) | 實支數 | 實支數 | 備註 |\n\n## 合計(萬元)\n\n| 合計(萬元) | 合計(萬元) | 合計(萬元) |\n|------|------|------|\n\n## 成果項目",
+      "metadata": {
+        "title": "2015-05-25_技術發展組_附件_317752799",
+        "source": "2015-05-25_技術發展組_附件_317752799.md",
+        "category": "research",
+        "department": "研發處"
+      },
+      "original_length": 997,
+      "question": "實驗室經營目標是如何與SDGs的對應項目鏈結的？",
+      "n8n_response": null,
+      "success": false,
+      "elapsed_time": null,
+      "evaluation": {
+        "retrieval_accuracy": 0,
+        "answer_faithfulness": 0,
+        "retrieval_reason": "n8n 請求失敗",
+        "faithfulness_reason": "無法評估"
+      }
+    },
+    {
+      "id": "ec398b90-6df3-4b13-aaa1-0d76f4f4e278",
+      "content": "dents who had failed to graduate from five consecutive\ncohorts (2000 –2004 inclusive). Admissions data included\nage, sex and domicile (defined as UK/EU or Overseas,\nfor Fee purposes), whether school leaver or graduate,\nand any interview gradings or notes made by the inter-\nviewers. In 2000 –2003 inclusive, candidates were\nawarded marks of 0, 1 or 2 against eight criteria; in 2004\nthis system changed to a grading of A-D for three cri-\nteria. Free-text remarks were often but not always made.",
+      "metadata": {
+        "type": "theory",
+        "title": "When did they leave, and why A retrospective case study of attrition on the Nottingham undergraduate medical course",
+        "source": "When did they leave, and why A retrospective case study of attrition on the Nottingham undergraduate medical course.pdf",
+        "category": "counseling"
+      },
+      "original_length": 494,
+      "question": "在2000年至2003年間，候選人是根據哪八個標準被評分的，分數範圍是多少？",
+      "n8n_response": null,
+      "success": false,
+      "elapsed_time": null,
+      "evaluation": {
+        "retrieval_accuracy": 0,
+        "answer_faithfulness": 0,
+        "retrieval_reason": "n8n 請求失敗",
+        "faithfulness_reason": "無法評估"
+      }
+    },
+    {
+      "id": "5a29d20d-f980-4526-8e25-f6ef194dde45",
+      "content": "| 課程類別 | 課程名稱 | 課程編碼 | 開課單位 | 學分 | 備註 |\n| -------- | -------- | -------- | -------- | ---- | ---- |\n| 選修 | 無機化學 | 3324152 | 材資系 | 3/3 | V |\n| 選修 | 無機化學Ⅰ | 3512023 | 分子系 | 3/3 | V |\n| 選修 | 無機化學Ⅱ | 3512024 | 分子系 | 3/3 | V |\n| 選修 | 有機化學 | 3502016 | 分子系 | 3/3 | V |\n| 選修 | 有機化學(一) | 3202037 | 化工系 | 3/3 | V |\n| 選修 | 有機化學(二) | 3202038 | 化工系 | 3/3 | V |\n| 選修 | 陶瓷製程 | 3324127 | 材資系 | 3/3 | V |\n| 選修 | 冶金動力論 | 3323172 | 材資系 | 3/3 | V |\n| 選修 | 材料合成 | 3323016 | 材資系 | 3/3 | V |\n| 選修 | 有機光電材料 | 3534035 | 分子系 | 2/2 | V |\n| 選修 | 高分子光電材料 | 3522020 | 分子系 | 3/3 | V |\n| 選修 | 高分子化學特論 | 3503016 | 分子系 | 3/3 | V |\n| 選修 | 高分子物性與加工 | 3203049 | 化工系 | 3/3 | V |\n| 選修 | 儀器分析 | 3534063 | 分子系 | 3/3 | V |\n| 選修 | 半導體製程 | 3315133 | 材資系 | 3/3 | V |\n| 選修 | 軟性電子材料與元件應用 | 3204119 | 化工系 | 3/3 | V |\n| 選修 | 化學與生醫感測器 | AW00001 | 化工系 | 3/3 | V |\n| 選修 | 半導體薄膜特性與製程 | 6504559 | 光電系 | 3/3 | V |\n| 選修 | 太陽能電池技術 | 6504543 | 光電系 | 3/3 | V |\n| 選修 | 燃料電池概論 | 4504107 | 能源系 | 3/3 | V |\n| 選修 | 半導體分子材料與製程檢測 | 3501021 | 分子系 | 2/2 | V |",
+      "metadata": {
+        "title": "2026-01-07_16-2-4-20_._AVG先進材料化學微學程_附件_AVG_",
+        "source": "2026-01-07_16-2-4-20_._AVG先進材料化學微學程_附件_AVG_.md",
+        "category": "admin",
+        "department": "教務處"
+      },
+      "original_length": 991,
+      "question": "在化工系開設的選修課程中，有機化學相關的課程有哪些？",
+      "n8n_response": null,
+      "success": false,
+      "elapsed_time": null,
+      "evaluation": {
+        "retrieval_accuracy": 0,
+        "answer_faithfulness": 0,
+        "retrieval_reason": "n8n 請求失敗",
+        "faithfulness_reason": "無法評估"
+      }
+    },
+    {
+      "id": "247c131d-0393-4f14-8a46-f6e3e7cd4826",
+      "content": "## 第十條\n凡曾在教育部認可之境外大學校院修讀之科目學分，得依本辦法有關規定酌情抵免。\n\n## 第十一條\n學分抵免初審單位得視需要要求學生提供原修習科目之相關資料，或以甄試方式進行學分抵免審查之依據。\n\n## 第十二條\n第二條第一項第一款至第十二款學生申請抵免後之科目，其原有成績本校不計入學生成績。\n\n## 第十三條\n不論學分抵免多寡，學生各學期所修學分數不得低於本校學則之規定。\n\n## 第十四條\n英文、體育、全民國防教育、校外實習、教育學程學分及以線上數位課程申請之抵免依其相關規定辦理。\n\n## 第十五條\n學生重補修必修科目如非原課程已停開，不得以科目名稱不同之學分抵免為原則。\n\n## 第十六條\n本辦法如有未盡事宜，悉依教育部相關法規及本校學則等相關規定辦理。\n\n## 第十七條\n本辦法經教務會議通過後公布施行，修正時亦同。",
+      "metadata": {
+        "source": "/home/yuchien/project_folder/files/rag_ready/教務處/教務類/2026-01-07_8-4-5_._學分抵免_附件_本校學生抵免學分辦法.md"
+      },
+      "original_length": 368,
+      "question": "學生在申請學分抵免時，是否需要提供原修習科目的相關資料，並且學分抵免初審單位可以採取何種方式進行審查？",
+      "n8n_response": null,
+      "success": false,
+      "elapsed_time": null,
+      "evaluation": {
+        "retrieval_accuracy": 0,
+        "answer_faithfulness": 0,
+        "retrieval_reason": "n8n 請求失敗",
+        "faithfulness_reason": "無法評估"
+      }
+    },
+    {
+      "id": "08815b80-6877-4775-bf58-c32ca97e2cef",
+      "content": "---\ntitle: \"國立臺北科技大學課程訂定及修訂準則\"\nsummary: \"本文件為國立臺北科技大學的課程訂定及修訂準則，涵蓋碩士班、博士班及四技、二技等各級學程的學分要求及課程架構，適用於該校所有相關學程。\"\ntags: [課程規範, 學分要求, 教育法規]\nprocessed_at: \"2026-01-08T13:35:37.681306\"\n---\n\n# 國立臺北科技大學課程訂定及修訂準則\n\n# 國立臺北科技大學課程訂定及修訂準則\n\n## 會議通過紀錄\n- 85年4月23日 教務會議通過\n- 86年1月7日 教務會議修正通過\n- 86年6月27日 教務會議修正通過\n- 86年12月15日 教務會議修正通過\n- 90年1月9日 教務會議修正通過\n- 91年1月15日 教務會議修正通過\n- 91年6月26日 教務會議修正通過\n- 92年1月13日 教務會議修正通過\n- 93年4月15日 臨時教務會議修正通過\n- 93年12月27日 教務會議修正通過\n- 95年4月18日 教務會議修正通過\n- 111年5月27日 教務會議通過\n- 95年12月26日 教務會議修正通過\n- 97年12月30日 教務會議修正通過\n- 101年5月1日 教務會議修正通過\n- 101年12月11日 教務會議修正通過\n- 103年5月6日 教務會議修正通過\n- 105年6月3日 教務會議修正通過\n- 106年1月3日 教務會議修正通過\n- 107年6月5日 教務會議通過\n- 108年5月13日 教務會議通過\n- 108年11月22日 教務會議通過\n- 109年5月11日 教務會議通過\n- 114年5月6日 校課程委員會議通過\n- 114年5月15日 教務會議通過\n\n## 條款內容\n### 第 一 條\n本準則係依據本校課程委員會設置辦法暨本校實際需要訂定之。\n\n### 第 二 條\n最低畢業總學分數（含論文及專題討論）：\n- 碩士班及博士班均為30學分；\n- 四技128學分(含)以上，至多不超過132學分為原則；\n- 二技72學分；\n- 五專220學分(含)以上。\n\n### 第 三 條\n研究所課程架構：除博士論文12學分、碩士論文6學分外，其餘課程科目由各所自行規劃。",
+      "metadata": {
+        "title": "2026-01-07_教務處法規一覽表_附件_E7",
+        "source": "2026-01-07_教務處法規一覽表_附件_E7.md",
+        "category": "admin",
+        "department": "教務處"
+      },
+      "original_length": 937,
+      "question": "國立臺北科技大學碩士班及博士班的最低畢業總學分數要求是多少？",
+      "n8n_response": null,
+      "success": false,
+      "elapsed_time": null,
+      "evaluation": {
+        "retrieval_accuracy": 0,
+        "answer_faithfulness": 0,
+        "retrieval_reason": "n8n 請求失敗",
+        "faithfulness_reason": "無法評估"
+      }
+    },
+    {
+      "id": "3463ba68-6189-4e3d-ad45-8207032f4979",
+      "content": "---\ntitle: \"傑出教學獎與優良教學獎\"\nsummary: \"本文件介紹國立臺北科技大學的傑出教學獎與優良教學獎的評選方式、作業時程及相關辦法，適用於全校專任教師及學生。\"\ntags: [獎助學金, 教學獎, 國立臺北科技大學]\nsource_url: \"https://oaa.ntut.edu.tw/p/412-1008-13889.php?Lang=zh-tw\"\ndepartment: \"教務處\"\ncategory: \"獎助學金\"\nprocessed_at: \"2026-01-07T23:36:52.820982\"\n---\n\n# 傑出教學獎與優良教學獎\n\n# 3-8 . 傑出教學獎與優良教學獎\n\n- 學生票選方式及時程，配合第二學期網路預選及學業成績查詢期間，於每學年第二學期15週~20週線上票選。\n- 學生投票資格：當學年曾修過三位以上(含)專任或專案教師課程之全校日間部及進修部學生，惟不包含日間部產業碩士專班、進修部境外專班及進修學院學生。\n- 學生投票數：當學年曾修過三位(含)以上專任或專案教師課程者即可投一票，小數點後無條件捨去。另專任(案)教師授課課程列計原則，請參閱辦法附表一。\n- 每位教師得分計算=該教師得票數／教師當學年度授課學生且具投票資格之總人數。倘若教師當學年度之授課學生總人次累計未達70人者(不含休學、退學以及期中撤選人次)，將不予列入學生票選結果名單，以實際衡量教師付出程度。\n- 委員人數為9~11人，委員會組成為教務長(擔任主席)、各學院專任副教授以上之教師代表1人、學生代表1人(由學生會自治會推薦)，及前一屆教學傑出獎獲教師1~3人。\n\n## 實施對象\n本校任教二年以上專任(案)教師。(年資計算至遴選作業年度七月三十一日)",
+      "metadata": {
+        "title": "2026-01-07_3-8_._傑出教學獎與優良教學獎_01_3-8 . 傑出教學獎與優良教學獎",
+        "source": "2026-01-07_3-8_._傑出教學獎與優良教學獎_01_3-8 . 傑出教學獎與優良教學獎.md",
+        "category": "scholarship",
+        "department": "教務處"
+      },
+      "original_length": 744,
+      "question": "國立臺北科技大學的「傑出教學獎與優良教學獎」的學生票選是在哪一個學期的哪幾週進行的？",
+      "n8n_response": null,
+      "success": false,
+      "elapsed_time": null,
+      "evaluation": {
+        "retrieval_accuracy": 0,
+        "answer_faithfulness": 0,
+        "retrieval_reason": "n8n 請求失敗",
+        "faithfulness_reason": "無法評估"
+      }
+    },
+    {
+      "id": "3c1fa8e7-5789-492e-a401-91e49e7cba10",
+      "content": "---\ntitle: \"國立臺北科技大學智慧鐵道微學程施行細則\"\nsummary: \"本文件為國立臺北科技大學智慧鐵道微學程的施行細則，涵蓋微學程的設立背景、修讀規定、課程要求及證書申請等事項，適用於該校及臺北聯合大學系統的學生。\"\ntags: [智慧鐵道, 微學程, 學程施行細則]\nprocessed_at: \"2026-01-07T18:13:03.875208\"\n---\n\n# 國立臺北科技大學智慧鐵道微學程施行細則\n\n# 國立臺北科技大學智慧鐵道微學程施行細則\n\n## 施行日期\n- 111年5月27日教務會議通過\n- 112年5月19日教務會議通過（修正第七條、第十一條、第十三條）\n\n## 施行依據\n本施行細則依據「國立臺北科技大學學程實施辦法」訂定之。\n\n## 微學程目的\n本微學程針對鐵道產業專業人才之培育，整合校內各學院的專業師資，規劃設立本「智慧鐵道」學程；並邀請鐵道產業菁英以業師身份，共同帶領同學投身鐵道產業的發展，熟悉各種鐵道車輛、號誌、電力、通信等設備，以期取得進入鐵道產業前所需的學習執照。\n\n## 修讀資格\n1. 本校及臺北聯合大學系統各學制學生皆得修讀本微學程，認證無名額限制，惟學生選課仍受各開課單位課程選修人數之限制。\n2. 修讀本微學程其科目成績須併入各該學期修習總學分及學期成績，另學生每學期所修學分上下限仍依相關選課規定辦理。\n\n## 課程規劃\n- 本微學程課程規劃表另訂之，課程規劃包括基礎課程、核心課程兩類。\n- 欲取得本微學程證明之學生，應至少修畢十一學分；基礎課程、核心課程類各應修習至少一門。\n\n## 學分計算\n1. 修畢本微學程科目之學分，屬原系專業課程，計入專業學分；非屬原系專業課程，得計入課程標準之「跨系所選修學分」或「跨領域及自由選修學分」，惟課程名稱或內容相同之科目，不得重複修習。\n2. 學生修畢本微學程所需科目與學分，應向教務單位申請學程修畢認定，經審核通過，由本校核發智慧鐵道微學程證書，並於畢業時和學位證書一同領取；如有特殊原因需提前申領者，應檢附相關證明，送請教務單位審查辦理。",
+      "metadata": {
+        "title": "2026-01-07_16-2-4-13_._AVB智慧鐵道微學程_附件_AVB",
+        "source": "2026-01-07_16-2-4-13_._AVB智慧鐵道微學程_附件_AVB.md",
+        "category": "admin",
+        "department": "教務處"
+      },
+      "original_length": 878,
+      "question": "智慧鐵道微學程的修讀資格有哪些限制？",
+      "n8n_response": null,
+      "success": false,
+      "elapsed_time": null,
+      "evaluation": {
+        "retrieval_accuracy": 0,
+        "answer_faithfulness": 0,
+        "retrieval_reason": "n8n 請求失敗",
+        "faithfulness_reason": "無法評估"
+      }
+    }
+  ]
+}
